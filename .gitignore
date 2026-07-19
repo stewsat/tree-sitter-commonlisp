@@ -1,0 +1,12 @@
+node_modules/
+*.wasm
+prebuilds/
+*.o
+*.a
+*.dylib
+*.so
+*.dll
+*.pc
+*.node
+target/
+Cargo.lock
