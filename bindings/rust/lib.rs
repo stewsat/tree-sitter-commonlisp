@@ -1,3 +1,6 @@
+// Copyright (c) Stewsat
+// Author: Yassin Achengli Benmouais
+
 //! This crate provides Common Lisp language support for the [tree-sitter] parsing library.
 //!
 //! Typically, you will use the [`LANGUAGE`] constant to add this language to a

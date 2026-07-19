@@ -1,3 +1,7 @@
+; Copyright (c) Stewsat
+; Author: Yassin Achengli Benmouais
+; SPDX-License-Identifier: BSD
+
 ; Document symbols for Common Lisp
 
 ; defun / defmacro / defmethod function definitions

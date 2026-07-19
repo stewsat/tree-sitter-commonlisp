@@ -2,7 +2,7 @@
 name = "tree-sitter-commonlisp"
 description = "Common Lisp language"
 version = "0.1.0"
-authors = ["Tao <tao@example.com>"]
+authors = ["Yassin Achengli Benmouais <achengli@github.com>"]
 license = "BSD"
 readme = "README.md"
 keywords = ["incremental", "parsing", "tree-sitter", "commonlisp", "lisp"]

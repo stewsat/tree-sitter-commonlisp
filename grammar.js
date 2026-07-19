@@ -1,6 +1,7 @@
 /**
  * @file Common Lisp language
- * @author Tao
+ * @author Yassin Achengli Benmouais
+ * @copyright Stewsat
  * @license BSD
  */
 

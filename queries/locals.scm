@@ -1,3 +1,7 @@
+; Copyright (c) Stewsat
+; Author: Yassin Achengli Benmouais
+; SPDX-License-Identifier: BSD
+
 ; Scopes for Common Lisp
 
 ; Lists with let/lambda/etc create scopes
