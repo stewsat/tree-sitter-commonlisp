@@ -1,7 +1,5 @@
 # tree-sitter-commonlisp
 
-[![CI](https://img.shields.io/github/actions/workflow/status/tree-sitter/tree-sitter-commonlisp/ci.yml?logo=github&label=CI)](https://github.com/tree-sitter/tree-sitter-commonlisp/actions/workflows/ci.yml)
-
 Common Lisp grammar for [tree-sitter](https://github.com/tree-sitter/tree-sitter).
 
 ## Usage
